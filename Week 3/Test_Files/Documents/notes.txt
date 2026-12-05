@@ -1,0 +1,2 @@
+This is my first test file.
+I am learning Python File Manager.
